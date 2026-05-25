@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vila Criativa HUBTECH LAB - Laboratório de Inovação, Talentos e Economia Digital em Santos/SP">
+<meta name="keywords" content="inovação, IA, empreendedorismo, juventude, Santos">
+<meta property="og:title" content="Vila Criativa HUBTECH LAB">
+<meta property="og:description" content="Transformando jovens em protagonistas da nova economia através de IA, empreendedorismo e resolução de problemas">
+<meta property="og:image" content="https://via.placeholder.com/1200x630/2563eb/ffffff?text=Vila+Criativa+HUBTECH+LAB">
+<meta property="og:url" content="https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/">
+
+<title>Vila Criativa HUBTECH LAB - Inovação e Tecnologia para Juventude</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    overflow-x:hidden;
+    color:#1e293b;
+}
+
+/* FUNDO ANIMADO */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:radial-gradient(circle, rgba(37,99,235,0.10) 0%, transparent 70%);
+    top:-200px;
+    right:-200px;
+    z-index:-1;
+    animation: float 6s ease-in-out infinite;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle, rgba(14,165,233,0.08) 0%, transparent 70%);
+    bottom:-200px;
+    left:-200px;
+    z-index:-1;
+    animation: float 8s ease-in-out infinite reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(20px); }
+}
+
+/* NAVBAR */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+.logo span {
+    color: #0f172a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+.share-btn {
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.share-btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* SLIDES */
+
+.slide{
+    width:100%;
+    min-height:100vh;
+    padding:140px 8% 80px;
+    display:none;
+    align-items:center;
+    justify-content:center;
+}
+
+.slide.active{
+    display:flex;
+    animation:fade 0.7s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.container{
+    max-width:1200px;
+    width:100%;
+}
+
+/* CAPA */
+
+.hero{
+    text-align:center;
+}
+
+.badge{
+    display:inline-block;
+    background:#dbeafe;
+    color:#2563eb;
+    padding:12px 24px;
+    border-radius:50px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:30px;
+    animation: slideInDown 0.8s ease;
+}
+
+.hero h1{
+    font-size:76px;
+    line-height:1;
+    margin-bottom:25px;
+    color:#0f172a;
+    font-weight:800;
+    animation: slideInUp 0.8s ease 0.1s both;
+}
+
+.hero h1 span{
+    color:#2563eb;
+}
+
+.hero h2{
+    font-size:28px;
+    color:#334155;
+    margin-bottom:30px;
+    font-weight:600;
+    animation: slideInUp 0.8s ease 0.2s both;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    color:#64748b;
+    max-width:950px;
+    margin:auto;
+    animation: slideInUp 0.8s ease 0.3s both;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+    animation: slideInUp 0.8s ease 0.4s both;
+}
+
+.cta-btn {
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cta-btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.cta-btn-primary:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(37,99,235,0.3);
+}
+
+.cta-btn-secondary {
+    background: white;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.cta-btn-secondary:hover {
+    background: #2563eb;
+    color: white;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TITULOS */
+
+.section-title{
+    font-size:42px;
+    margin-bottom:40px;
+    color:#0f172a;
+    font-weight:800;
+    border-left:8px solid #2563eb;
+    padding-left:18px;
+}
+
+/* GRID */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:28px;
+}
+
+/* CARDS */
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:0 10px 40px rgba(15,23,42,0.06);
+    transition:0.3s;
+    border:1px solid #e2e8f0;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow: 0 15px 50px rgba(37,99,235,0.15);
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:18px;
+    color:#0f172a;
+}
+
+.card p{
+    font-size:16px;
+    line-height:1.8;
+    color:#475569;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+/* LISTAS */
+
+.list{
+    margin-top:25px;
+}
+
+.list li{
+    margin-bottom:14px;
+    line-height:1.8;
+    color:#475569;
+}
+
+/* TIMELINE */
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.timeline-item{
+    background:white;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    border-left:6px solid #2563eb;
+    transition: 0.3s;
+}
+
+.timeline-item:hover {
+    transform: translateX(10px);
+}
+
+.timeline-item h3{
+    margin-bottom:12px;
+    color:#0f172a;
+}
+
+.timeline-item p{
+    color:#475569;
+    line-height:1.8;
+}
+
+/* CASES */
+
+.case{
+    background:white;
+    padding:35px;
+    border-radius:24px;
+    margin-bottom:30px;
+    border-left:8px solid #2563eb;
+    box-shadow:0 10px 35px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.case:hover {
+    transform: translateY(-5px);
+}
+
+.case h3{
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.case p{
+    line-height:1.9;
+    color:#475569;
+}
+
+/* SHARE SECTION */
+
+.share-section {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    text-align: center;
+    margin-top: 40px;
+    box-shadow: 0 10px 40px rgba(15,23,42,0.06);
+}
+
+.share-section h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #0f172a;
+}
+
+.share-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.share-btn-social {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.share-btn-whatsapp {
+    background: #25D366;
+}
+
+.share-btn-whatsapp:hover {
+    transform: scale(1.15);
+    background: #20BA5A;
+}
+
+.share-btn-facebook {
+    background: #1877F2;
+}
+
+.share-btn-facebook:hover {
+    transform: scale(1.15);
+    background: #0A66C2;
+}
+
+.share-btn-twitter {
+    background: #000000;
+}
+
+.share-btn-twitter:hover {
+    transform: scale(1.15);
+    background: #333333;
+}
+
+.share-btn-linkedin {
+    background: #0A66C2;
+}
+
+.share-btn-linkedin:hover {
+    transform: scale(1.15);
+    background: #084399;
+}
+
+.share-btn-copy {
+    background: #2563eb;
+    padding: 0 20px;
+    width: auto;
+}
+
+.share-btn-copy:hover {
+    background: #1d4ed8;
+}
+
+.copy-feedback {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #2563eb;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.copy-feedback.show {
+    opacity: 1;
+}
+
+/* FOOTER */
+
+.footer{
+    text-align:center;
+    margin-top:50px;
+    color:#64748b;
+    font-size:16px;
+    padding: 30px 0;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* CONTROLES */
+
+.controls{
+    position:fixed;
+    bottom:30px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:20px;
+    z-index:999;
+}
+
+.btn{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    box-shadow:0 10px 30px rgba(37,99,235,0.3);
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background: #1d4ed8;
+}
+
+.counter{
+    background:white;
+    padding:18px 24px;
+    border-radius:50px;
+    font-weight:700;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+.navbar {
+    padding: 12px 4%;
+}
+
+.nav-links {
+    display: none;
+}
+
+.hero h1{
+    font-size:44px;
+}
+
+.hero h2{
+    font-size:22px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.section-title{
+    font-size:30px;
+}
+
+.cta-buttons {
+    flex-direction: column;
+}
+
+.cta-btn {
+    width: 100%;
+}
+
+.share-buttons {
+    gap: 10px;
+}
+
+.controls {
+    bottom: 20px;
+    gap: 10px;
+}
+
+.btn {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+}
+
+.counter {
+    padding: 12px 18px;
+    font-size: 14px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">VILA <span>CRIATIVA</span></div>
+    <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#visao">Visão</a></li>
+        <li><a href="#programa">Programa</a></li>
+        <li><a href="#impactos">Impactos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+    </ul>
+    <a href="#" class="share-btn" onclick="document.querySelector('.controls').scrollIntoView(); return false;">Compartilhar</a>
+</nav>
+
+<!-- SLIDE 1 - CAPA -->
+
+<section class="slide active" id="inicio">
+
+<div class="container hero">
+
+<div class="badge">
+🚀 Inovação Social • Economia Digital • Juventude
+</div>
+
+<h1>
+VILA CRIATIVA<br>
+<span>HUBTECH LAB</span>
+</h1>
+
+<h2>
+Laboratório de Inovação, Talentos e Economia Digital
+</h2>
+
+<p>
+Transformando jovens em protagonistas da nova economia através da Inteligência Artificial, empreendedorismo e resolução de problemas reais da comunidade.
+</p>
+
+<div class="cta-buttons">
+    <button class="cta-btn cta-btn-primary" onclick="nextSlide()">Saiba Mais →</button>
+    <button class="cta-btn cta-btn-secondary" onclick="document.getElementById('compartilhamento').scrollIntoView()">Compartilhar</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 2 - VISÃO -->
+
+<section class="slide" id="visao">
+
+<div class="container">
+
+<h2 class="section-title">
+1. Visão Estratégica
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-icon">🌍</div>
+<h3>Democratização da Tecnologia</h3>
+<p>
+O HUBTECH LAB leva inovação, IA e pensamento empreendedor para jovens das comunidades de Santos.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📱</div>
+<h3>Smartphone como Ferramenta</h3>
+<p>
+O celular passa a ser uma ferramenta de construção, aprendizado, renda e transformação social.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">⚡</div>
+<h3>DNA de Startup</h3>
+<p>
+Metodologias ágeis, MVPs, Design Thinking e resolução prática de problemas aplicadas ao território.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 3 - DESAFIO -->
+
+<section class="slide">
+
+<div class="container">
+
+<h2 class="section-title">
+2. O Desafio
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-icon">🤖</div>
+<h3>Mercado em Transformação</h3>
+<p>
+A Inteligência Artificial está mudando rapidamente o mercado de trabalho e exigindo novas competências.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">💡</div>
+<h3>Baixo Acesso à Inovação</h3>
+<p>
+Muitos jovens ainda consomem tecnologia sem aprender a construir soluções utilizando ela.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🏪</div>
+<h3>Pequenos Negócios</h3>
+<p>
+Famílias empreendedoras e comércios locais ainda operam de forma desorganizada e pouco digital.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 4 - SOLUÇÃO -->
+
+<section class="slide">
+
+<div class="container">
+
+<h2 class="section-title">
+3. A Solução
+</h2>
+
+<div class="card">
+
+<p style="font-size:18px;line-height:1.9;">
+
+O HUBTECH LAB funciona como uma incubadora pública de talentos e inovação social, formando jovens para construir soluções digitais utilizando Inteligência Artificial, metodologias ágeis e ferramentas acessíveis.
+
+</p>
+
+<ul class="list">
+
+<li>✨ Inteligência Artificial aplicada</li>
+
+<li>🛠️ Construção de MVPs e protótipos</li>
+
+<li>🎨 Design Thinking</li>
+
+<li>📊 Scrum e metodologias ágeis</li>
+
+<li>💻 Ferramentas gratuitas e low-code</li>
+
+<li>🚀 Desenvolvimento de pensamento empreendedor</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 5 - METODOLOGIA -->
+
+<section class="slide" id="programa">
+
+<div class="container">
+
+<h2 class="section-title">
+4. Metodologia do Programa (4 Semanas)
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>📅 Semana 1 — Mentalidade de Startup</h3>
+<p>
+Introdução à inovação, Design Thinking e levantamento de dores reais da comunidade.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>🔧 Semana 2 — MVP e Soluções</h3>
+<p>
+Criação prática de protótipos, automações simples e ferramentas digitais.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>⚙️ Semana 3 — Sprint e Evolução</h3>
+<p>
+Aplicação de Scrum, validação prática e desenvolvimento dos projetos.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>🎤 Semana 4 — Pitch Day</h3>
+<p>
+Apresentação pública dos projetos desenvolvidos pelos jovens.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 6 - IMPACTOS -->
+
+<section class="slide" id="impactos">
+
+<div class="container">
+
+<h2 class="section-title">
+5. Impactos Esperados
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-icon">👥</div>
+<h3>Impacto Social</h3>
+<p>
+Inclusão produtiva, autoestima, protagonismo juvenil e democratização da inovação.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">💰</div>
+<h3>Impacto Econômico</h3>
+<p>
+Fomento ao empreendedorismo local e fortalecimento da economia criativa.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🌆</div>
+<h3>Impacto Territorial</h3>
+<p>
+Levantamento de dores reais da comunidade e jovens atuando como solucionadores locais.
+</p>
+</div>
+
+<div class="card">
+<div class="card-icon">📚</div>
+<h3>Impacto Educacional</h3>
+<p>
+Desenvolvimento de competências do futuro e letramento digital aplicado.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 7 - CASOS -->
+
+<section class="slide">
+
+<div class="container">
+
+<h2 class="section-title">
+6. Casos Reais Aplicados
+</h2>
+
+<div class="case">
+
+<h3>
+📱 CASE 1 — Turismo e Organização Familiar
+</h3>
+
+<p>
+Uma jovem participante criou um site integrado a um CRM para profissionalizar o atendimento da mãe, que atuava na área de turismo utilizando apenas WhatsApp de forma desorganizada. Resultado: aumento de leads e organização dos processos.
+</p>
+
+</div>
+
+<div class="case">
+
+<h3>
+💳 CASE 2 — Monetização Imediata
+</h3>
+
+<p>
+Outro jovem passou a desenvolver pequenas plataformas digitais e micro soluções para comerciantes locais, iniciando a monetização prática do conhecimento adquirido no programa.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SLIDE 8 - SOBRE -->
+
+<section class="slide" id="sobre">
+
+<div class="container">
+
+<h2 class="section-title">
+7. Sobre a Proponente
+</h2>
+
+<div class="card">
+
+<p style="font-size:18px;line-height:1.9;">
+
+Sou <strong>Cida Moreira</strong>, santista, palestrante em inovação e docente. Recentemente palestrei na FATEC Santos sobre o tema "Do Prompt ao MVP", demonstrando como a Inteligência Artificial pode ser utilizada para inclusão produtiva e democratização da tecnologia.
+
+<br><br>
+
+Com mais de 14 anos de experiência no ecossistema de startups, inovação e capacitação empreendedora, desenvolvi uma metodologia própria voltada ao letramento digital, empreendedorismo e transformação social através da tecnologia acessível.
+
+</p>
+
+</div>
+
+<div class="share-section" id="compartilhamento">
+    <h3>🚀 Compartilhe este Projeto</h3>
+    <p style="color: #64748b; margin-bottom: 25px;">Ajude a divulgar a Vila Criativa HUBTECH LAB</p>
+    <div class="share-buttons">
+        <a href="https://wa.me/?text=Conheça%20Vila%20Criativa%20HUBTECH%20LAB%20-%20Laboratório%20de%20Inovação%20e%20Tecnologia%20para%20Jovens%20em%20Santos%20👉%20https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/" target="_blank" class="share-btn-social share-btn-whatsapp" title="Compartilhar no WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/" target="_blank" class="share-btn-social share-btn-facebook" title="Compartilhar no Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://twitter.com/intent/tweet?text=Vila%20Criativa%20HUBTECH%20LAB%20-%20Transformando%20jovens%20em%20protagonistas%20da%20nova%20economia&url=https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/" target="_blank" class="share-btn-social share-btn-twitter" title="Compartilhar no Twitter">
+            <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/" target="_blank" class="share-btn-social share-btn-linkedin" title="Compartilhar no LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <button onclick="copyToClipboard()" class="share-btn-social share-btn-copy" title="Copiar Link">
+            <i class="fas fa-link"></i>
+        </button>
+    </div>
+    <div class="copy-feedback" id="copyFeedback">✅ Link copiado para a área de transferência!</div>
+</div>
+
+<div class="footer">
+
+VILA CRIATIVA HUBTECH LAB • Santos/SP<br>
+<small>Transformando Jovens em Protagonistas da Inovação</small>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTROLES -->
+
+<div class="controls">
+
+<button class="btn" onclick="prevSlide()" title="Slide Anterior">
+❮
+</button>
+
+<div class="counter">
+<span id="current">1</span> / 8
+</div>
+
+<button class="btn" onclick="nextSlide()" title="Próximo Slide">
+❯
+</button>
+
+</div>
+
+<script>
+
+let slideIndex = 0;
+
+const slides = document.querySelectorAll('.slide');
+
+function showSlide(index){
+
+slides.forEach(slide=>{
+slide.classList.remove('active');
+});
+
+slides[index].classList.add('active');
+
+document.getElementById('current').innerText = index + 1;
+
+}
+
+function nextSlide(){
+
+slideIndex++;
+
+if(slideIndex >= slides.length){
+slideIndex = 0;
+}
+
+showSlide(slideIndex);
+
+}
+
+function prevSlide(){
+
+slideIndex--;
+
+if(slideIndex < 0){
+slideIndex = slides.length - 1;
+}
+
+showSlide(slideIndex);
+
+}
+
+function copyToClipboard() {
+    const url = 'https://Cida2024.github.io/Vila-Criativa-HubTeach-Lab/';
+    navigator.clipboard.writeText(url).then(() => {
+        const feedback = document.getElementById('copyFeedback');
+        feedback.classList.add('show');
+        setTimeout(() => {
+            feedback.classList.remove('show');
+        }, 3000);
+    }).catch(() => {
+        alert('Link: ' + url);
+    });
+}
+
+document.addEventListener('keydown',function(e){
+
+if(e.key === 'ArrowRight'){
+nextSlide();
+}
+
+if(e.key === 'ArrowLeft'){
+prevSlide();
+}
+
+});
+
+</script>
+
+</body>
+</html>
